@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<APIProxy revision="1" name="apigee-migration-tailor-api-v10">
+    <Basepaths>/apigee-migration-tailor-api-v10</Basepaths>
+    <ConfigurationVersion majorVersion="4" minorVersion="0"/>
+    <CreatedAt>1782716443627</CreatedAt>
+    <CreatedBy>prakat@financialdataexchange.org</CreatedBy>
+    <Description></Description>
+    <DisplayName>apigee-migration-tailor-api-v10</DisplayName>
+    <LastModifiedAt>1782716443627</LastModifiedAt>
+    <LastModifiedBy>prakat@financialdataexchange.org</LastModifiedBy>
+    <ManifestVersion>SHA-512:86b22dec56895f0ddab694b8dcebffbebd181d2a8a10f6be095fb4381844d5ec5e68f81c2ad209b532968fd43daa280eccc401942d4660ce5b99f32e450c11bc:ap-northeast-1</ManifestVersion>
+    <Policies/>
+    <ProxyEndpoints>
+        <ProxyEndpoint>default</ProxyEndpoint>
+    </ProxyEndpoints>
+    <Resources/>
+    <Spec></Spec>
+    <TargetServers/>
+    <TargetEndpoints>
+        <TargetEndpoint>default</TargetEndpoint>
+    </TargetEndpoints>
+</APIProxy>
